@@ -20,18 +20,13 @@ React 18+ (TypeScript) / Vite / Material UI / react-window
 ## Setup Instructions
 
 ```bash
-git clone https://github.com/your-username/flight-schedule-table.git && cd flight-schedule-table && npm install && npm run dev
+git clone https://github.com/Yashkhare198/Flight-Schedule-Management.git
+cd Flight-Schedule-Management
+npm install
+npm run dev
 ```
 
-Open http://localhost:5173. For production: npm run build.
+Open http://localhost:5173. 
 
-Project Structure -
+For production: npm run build.
 
-src/
-├── components/ (FilterBar.tsx, FlightTable.tsx)
-├── data/flights.json
-├── hooks/useFlights.ts
-├── types/flight.ts
-├── App.tsx
-├── main.tsx
-└── index.css
